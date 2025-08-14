@@ -1,0 +1,119 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    width: 100%;
+}
+
+.toggle-tag{
+    color: white;
+    background-color: black;
+}
+
+p{
+    border-radius: 10px;
+    padding: 5px 10px;
+    margin-bottom: 5px;
+    width: 200px;
+}
+
+p:hover{
+    background-color: #222222;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+span{
+    margin-left: 10px;
+}
+
+i{
+    font-size: 20px;
+}
+
+.top-para{
+    text-align: center;
+    padding: 3px 12px;
+    background-color: #222222;
+    border-radius: 7px;
+    margin-left: 10px;
+    width: auto;
+}
+
+.top-para:hover{
+    font-weight: 400;
+    cursor: pointer;
+}
+
+.top-para-1{
+    margin-left: 0;
+}
+
+.container-1{
+    padding-left: 15px;
+}
+
+.top-container{
+    padding-left: 25px;
+    margin-top: 1.5em;
+}
+
+main{
+    padding: 0;
+}
+
+.home-btn{
+    background-color: #222222;
+}
+
+.containers-1{
+    display: none;
+}
+
+.containers-2{
+    display: none;
+}
+
+@media (max-width: 1300px){
+    .container-1{
+        width: 60%;
+    }
+    .google-ad-box2{
+        width: 40%;
+    }
+}
+
+@media (max-width: 1099px){
+
+    .main-section{
+        width: 100%;
+    }
+}
+
+@media (max-width: 900px){
+
+    .container-1{
+        width: 100%;
+    }
+
+    .google-ad-box2{
+        display: none;
+    }
+}
+
+@media (max-width: 750px){
+    .search-and-microphones{
+        display: none;
+    }
+}
+
+@media (max-width: 575px){
+    .main-section{
+        margin-left: auto;
+        margin-right: auto;
+        padding: 0 20px;
+    }
+}
